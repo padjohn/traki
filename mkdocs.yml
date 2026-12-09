@@ -2,7 +2,7 @@ site_name: TRAKI
 repo_url: https://github.com/padjohn/traki/
 repo_name: traki
 edit_uri: edit/main/docs/
-site_url: https://padjohn.github.io/traki/
+site_url: https://trachi.net/
 site_description: "Artificial freedom for artificial people."
 
 theme:
@@ -111,7 +111,4 @@ extra_css:
 extra_javascript:
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
   - javascripts/tablesort.js
-  - https://unpkg.com/cytoscape@3.26.0/dist/cytoscape.min.js
-  - https://unpkg.com/dagre@0.8.5/dist/dagre.min.js
-  - https://unpkg.com/cytoscape-dagre@2.5.0/cytoscape-dagre.js
   - https://cdn.jsdelivr.net/npm/@squidfunk/mkdocs-material@latest/dist/partials/embed.css
