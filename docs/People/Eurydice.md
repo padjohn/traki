@@ -13,7 +13,7 @@ tags:
     **Born:** 17th December 1890 || Nikomeda
 
     **Career**:  
-    SEA [1913]
+    SEA 1913
     [EnKAD][] [1915]  
     [CoExA][] [1918]  
     [IIS][] [1921]  

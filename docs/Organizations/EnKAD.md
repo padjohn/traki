@@ -10,16 +10,18 @@ description: The Endo-Kathartic Dialect is the domestic branch of the Ionian Int
 The **Endo-Kathartic Dialect** is the domestic branch of [Ionian Intelligence Service][]. 
 
 ## Foundation
-Born from a loose assembly of locally organized veterans, EnKAD emerged as a result of the first **Congress to combat liberal and socialist terrorism** in 1905. Although EnKAD established a reputation for violence, the government's inability to deal with wide-spread strikes gradually shifted the perception towards EnKAD's brutal but ultimately effective interventions. When EnKAD was formalized as the paramilitary wing of the newly-formed ION, the former gained further legitimacy as protectors of locally-elected officials. 
+EnKAD emerged as an umbrella of locally-organized veterans during the **2nd Congress to combat liberal and socialist terrorism** (1902). The organization served to negotiate contracts and delegate them to regional branches. It quickly established a reputation for violent repression, while strikes turned to squats and sabotage. The government's inability to respond led to a gradual acceptance of EnKAD's brutal interventions. As the paramilitary wing of the Ionian Party (ION), EnKAD oversaw the protection of ION officials and – according to several members of parliament – regularly engaged in political intimidation.
 
 ## Smyrna
-This shift in public opinion – bolstered by rising unemployment and inflation – saw a detachment of several hundred Dialects greeted by roaring cheers as they marched into Smyrna. The leader of the Anatolian section – known under his mononym *Crius* - proudly declared the city as 
+Rising unemployment and inflation saw a detachment of Dialects greeted by cheers as it marched into Smyrna. The leader of the Anatolian section – known under his mononym *Crius* - proudly declared the city as 
 
 !!! quote "Aion ionia – A Nation against Time"
 
     *The core, the heart, the center of humanity.*
 
-Although the Hellenian government and several dozen other states condemned the occupation of a city formally under international administration, no it took several months to formulate a physical response. By that time, EnKAD had not only marched on Smyrna – but also on Athens, Thessaloniki Nikomeda and Byzantion. Through a mixture of campaigning, lobbying and intimidation, the ION achieved 38% in the 1910 elections. 
+The Hellenian government condemned the occupation of the city, but was unable to conduct a kinetic response. In the meantime, ION was projected to lead the 1905 election with a share of 24%. Thoma's assassination  
+
+## Byzantion Stairs
 
 !!! construction
     Ekklesia, Majority, Dichotomy

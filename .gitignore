@@ -1,5 +1,11 @@
 site/
 venv/
 .cache/
+wandb/
 import.ipynb
 __pycache__/
+data/
+.env
+/TRAGI
+.idea/
+.mcp.json
